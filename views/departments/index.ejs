@@ -1,0 +1,13 @@
+<h2>Files</h2>
+<a href="/departments/new">Create New File</a>
+<ul>
+  <% departments.forEach(function(file) { %>
+    <li>
+      <%= department.name %> - <%= department.description %> 
+      <a href="/departments/edit/<%= file.id %>">Edit</a> | 
+      <form action="/departments/delete/<%= department.id %>" method="POST" style="display:inline;">
+        <button type="submit">Delete</button>
+      </form>
+    </li>
+  <% }); %>
+</ul>

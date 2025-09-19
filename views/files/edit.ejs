@@ -1,0 +1,10 @@
+<h2>Edit File</h2>
+<form action="/files/edit/<%= file.id %>" method="POST">
+  <label for="name">File Name:</label>
+  <input type="text" id="name" name="name" value="<%= file.name %>" required><br><br>
+
+  <label for="description">Description:</label>
+  <textarea id="description" name="description"><%= file.description %></textarea><br><br>
+
+  <button type="submit">Update</button>
+</form>
